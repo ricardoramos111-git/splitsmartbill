@@ -1,0 +1,1 @@
+ALTER TABLE "item_assignments" ADD COLUMN "covered_quantity" integer DEFAULT 0 NOT NULL;
